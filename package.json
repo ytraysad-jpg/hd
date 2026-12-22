@@ -1,0 +1,15 @@
+{
+  "name": "editor-hd",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.11.0",
+    "@upscalerjs/esrgan-slim": "^1.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "upscaler": "^1.0.0"
+  },
+  "devDependencies": { "@vitejs/plugin-react": "^4.3.0", "vite": "^6.0.0" }
+}
